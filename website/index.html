@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Schedule | Сабақ кестесі</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">🎓 School<span>Schedule</span></div>
+    <nav>
+        <a href="#home">Басты бет</a>
+        <a href="#schedule">Сабақ кестесі</a>
+        <a href="#about">Жоба туралы</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tag">ОҚУШЫЛАРҒА АРНАЛҒАН ПЛАТФОРМА</p>
+        <h1>Сабақ кестесі<br><span>әрқашан қолыңда!</span></h1>
+        <p>Күнделікті сабақтарыңды бақыла, пәндеріңді қара және уақытыңды тиімді жоспарла.</p>
+        <a href="#schedule" class="main-btn">Кестені көру →</a>
+    </div>
+    <div class="hero-icon">📚</div>
+</section>
+
+<section class="schedule-section" id="schedule">
+    <div class="section-heading">
+        <p>ЖОСПАРЛАУ</p>
+        <h2>Апталық сабақ кестесі</h2>
+        <span>Өз сабақтарыңды бір жерден басқар</span>
+    </div>
+
+    <div class="toolbar">
+        <h3>📅 Сабақтар тізімі</h3>
+        <button class="add-btn" id="addLessonBtn">+ Сабақ қосу</button>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>КҮН</th>
+                    <th>ПӘН</th>
+                    <th>КАБИНЕТ</th>
+                    <th>БАСТАЛУЫ</th>
+                    <th>ҰЗАҚТЫҒЫ</th>
+                    <th>ӘРЕКЕТ</th>
+                </tr>
+            </thead>
+            <tbody id="lessonList"></tbody>
+        </table>
+    </div>
+
+    <p class="empty-message" id="emptyMessage">Әзірге сабақ жоқ. Жаңа сабақ қосыңыз.</p>
+</section>
+
+<section class="about" id="about">
+    <h2>Жоба туралы</h2>
+    <p>SchoolSchedule — сабақ кестесін ыңғайлы ұйымдастыруға арналған веб-жоба.</p>
+    <div class="features">
+        <div>📘 <h3>Пәндер</h3><p>Барлық сабақ бір жерде</p></div>
+        <div>⏰ <h3>Уақыт</h3><p>Сабақ уақытын бақылау</p></div>
+        <div>📋 <h3>Жоспар</h3><p>Апталық кестені басқару</p></div>
+    </div>
+</section>
+
+<div class="modal" id="lessonModal">
+    <form id="lessonForm" class="modal-content">
+        <h2>Жаңа сабақ қосу</h2>
+
+        <label>Апта күні</label>
+        <select id="day" required>
+            <option value="">Күнді таңдаңыз</option>
+            <option>Дүйсенбі</option>
+            <option>Сейсенбі</option>
+            <option>Сәрсенбі</option>
+            <option>Бейсенбі</option>
+            <option>Жұма</option>
+            <option>Сенбі</option>
+        </select>
+
+        <label>Пән атауы</label>
+        <input id="subject" placeholder="Мысалы: Математика" required>
+
+        <label>Кабинет</label>
+        <input id="room" placeholder="Мысалы: 101" required>
+
+        <label>Басталу уақыты</label>
+        <input id="start" type="time" required>
+
+        <div class="modal-actions">
+            <button type="button" class="cancel-btn" id="cancelBtn">Болдырмау</button>
+            <button type="submit" class="add-btn">Сақтау</button>
+        </div>
+    </form>
+</div>
+
+<footer>
+    <p>© 2026 SchoolSchedule | Сабақ кестесін басқару жүйесі</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
