@@ -1,0 +1,1 @@
+LESSON_MIN = 45
